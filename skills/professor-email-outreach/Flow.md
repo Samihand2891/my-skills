@@ -1,0 +1,46 @@
+# Workflow and code flow
+
+## Repository installation flow
+
+Clone repository -> copy `skills/professor-email-outreach/` to the agent's skills directory -> refresh skill catalog -> invoke by request. For live outreach work, find the user's `Colleges and internships` page by title or supplied link before following the skill flow below. If the page cannot be found, ask for its link or selected row and continue with supplied material.
+
+## Skill flow
+
+For research ideas, proposals and full packs, match all selected labs to the user's evidence, then present possible contributions and uncertainties for each. Verify each paper link, distinguish prior reading from new recommendations and explain what to read for each direction. Finish any requested emails separately. Pause proposal work until the user says “build” in a later message. Reuse the reviewed directions and relevant links for the requested labs and draft the six-part proposal for each. New targets start with the contribution review.
+
+User request -> mode selection in SKILL.md -> fetch existing Notion page -> match selected outreach row + paper row -> reuse confirmed applicant facts -> verify missing current facts/route -> draft with the guide's eight blocks and selected A–D template -> lint -> score Fit/Ask/Evidence/Preparation/Tone/Credibility/Brevity where appropriate -> guide checklist plus separate execution blockers -> deliver copy-ready text.
+
+An authorized external action branches after review: refetch target/thread -> perform the specific write/draft/send/schedule -> verify result -> log only the actual outcome. Unknown route blocks send-readiness; forbidden contact redirects to the official application channel. Connector failure yields an unsynced draft/log row rather than a duplicate database.
+
+## Resource flow
+
+- source-guide.md establishes the PDF's author, fingerprint, page map and the boundary between source guidance and skill/user adaptations.
+- notion-source.md locates the existing record and explains columns.
+- applicant-profile.md distinguishes confirmed facts from needed inputs.
+- japan-and-routes.md and professor-research.md establish route and evidence.
+- email-rules.md defines claim handling, word targets and the checklist.
+- templates.md generates A–D text; sample-emails.md offers fictional calibration.
+- research-idea.md guides contribution review and subsequent proposal drafting for the requested scope.
+- scoring-rubric.md applies seven human judgments after linting.
+- tracker-integration.md controls authorized status updates and connector boundaries.
+- outreach_tracker_template.csv provides an optional export header only.
+
+## scripts/lint_email.py
+
+1. main(argv) parses file/template/surname/final options and reads UTF-8 (including BOM). Input/encoding failures return 2; it never writes, sends or connects to a service.
+2. lint(text, template, surname, final) validates template and accumulates Finding(level, code, message) records. It calls split_email, body_text and normalize.
+3. split_email(text) recognizes Subject on the first nonblank line and returns subject/message/presence. Missing subject does not discard the body, so other checks still run.
+4. body_text(message) removes a leading recognized greeting and text from a conventional sign-off onward, for approximate word count only. Unusual signatures may affect the count, never factual validation.
+5. normalize(value) applies Unicode NFKC and case folding for supplied-family-name comparison; it preserves diacritics. The supplied surname is not an independent identity check.
+6. lint reports subject/body errors, unresolved fields (warning or final-mode error), surname mismatch, and editorial warnings for subject length (about 12 words), count/greeting/ask/attachments. Main-body targets follow guide page 26: A 170–230, B/C 200–280 and D 60–120. These are warnings, not send authorization. It returns findings plus count.
+7. main prints findings and manual-review limits; it returns 1 for any ERROR, otherwise 0. WARN alone does not block a draft. Passing --final does not authorize sending or prove readiness.
+
+## Failure interpretation
+
+An input error precedes all lint checks. A split/subject issue affects subject diagnosis, while body checks still run. Count warnings depend on greeting/sign-off recognition. Surname comparison depends on the user supplying the intended family name. Missing facts, scientific quality, route permissions, actual files/links and external-action authorization are assessed after lint by the skill workflow.
+
+## Validation harness
+
+The chat's work/test_lint_email.py creates fictional draft text in email(), calls lint through LintTests.codes(), and checks actual findings. The CLI test writes a temporary UTF-8 BOM draft, invokes main in a separate process, then verifies success, unresolved-field failure and missing-file failure via exit codes. Fixtures remain outside the installed skill and do not touch Notion or email services. UI metadata is generated by the bundled skill-creator generator; no explicit-only invocation policy is added.
+
+Source-alignment tests additionally exercise the minimum/maximum and adjacent word counts for all A–D templates, verifying that length warnings never become final-mode errors, plus the 12/13-word subject boundary. PDF extraction/rendering is read-only source analysis in the chat's work directory; the PDF and full extracted text are not installed.
