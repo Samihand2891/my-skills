@@ -1,6 +1,6 @@
 ---
 name: professor-email-outreach
-description: Draft, score, and follow up on academic outreach emails for research internships, graduate supervision, or scholarships. Use the existing Notion shortlist and paper map to identify contributions for each selected lab. Draft research proposals only after the user reviews the directions and says “build”.
+description: Use when the user asks to draft, score, or follow up on academic outreach emails for research internships, graduate supervision, or scholarships. Consult the existing Notion shortlist and paper map to identify contributions for selected labs. Draft research proposals only after the user reviews the directions and says “build”.
 ---
 
 # Professor Email Outreach

@@ -4,6 +4,7 @@
 
 - Published the skill under `skills/professor-email-outreach/` with a repository README and MIT license.
 - Replaced the local PDF path and direct Notion page ID with portable discovery and access instructions.
+- Clarified the description's request triggers for skill discovery.
 - Kept the linter, references, tracker template, and maintenance documentation together.
 
 ## 2026-12-12 — Reading links for research directions
