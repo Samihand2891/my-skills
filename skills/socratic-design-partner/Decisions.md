@@ -1,5 +1,11 @@
 # Decisions
 
+## 2026-12-17 — Avoid agreement without analysis
+
+- A design partner should state when a choice conflicts with the stated goals and explain the causal tradeoff, instead of mirroring the user's preference.
+- Recommendations are conditional on objectives and evidence; there is no universal optimal parameter. New constraints or evidence may justify changing the recommendation.
+- Keep a challenged decision open when the reason does not address the objection. An explicit informed insistence is a deliberate override, not evidence that the option became optimal. Record its consequences and continue.
+
 ## 2026-12-17 — Feedback and publication
 
 - Use feedback from actual sessions to improve the skill when it exposes a reusable gap. Keep one project's design choices in that project's record so the skill remains broadly useful.
