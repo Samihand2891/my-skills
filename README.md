@@ -10,9 +10,14 @@ Clone this repository, then copy the skill folder into your agent's skills direc
 git clone https://github.com/Samihand2891/my-skills.git
 Copy-Item -Recurse -Force .\my-skills\skills\professor-email-outreach "$HOME\.codex\skills\professor-email-outreach"
 Copy-Item -Recurse -Force .\my-skills\skills\socratic-design-partner "$HOME\.codex\skills\socratic-design-partner"
+Copy-Item -Recurse -Force .\my-skills\skills\second-brain-builder "$HOME\.codex\skills\second-brain-builder"
 ```
 
 Each installed folder must contain its `SKILL.md` at the top level. Restart or refresh your agent's skill catalog after installation.
+
+## Second Brain Builder
+
+Use [Second Brain Builder](skills/second-brain-builder/SKILL.md) to build or extend a local Obsidian-readable knowledge workspace. It adapts Karpathy's persistent wiki pattern to an existing project, preserves original sources, and guides capture, retrieval, maintenance, testing and an optional approved private backup. The [setup blueprint](skills/second-brain-builder/references/setup-blueprint.md) maps the supplied build document; the [existing approach](skills/second-brain-builder/references/existing-approach.md) is a dated snapshot that must be checked against the live project. The private vault itself is not included here.
 
 ## Socratic Design Partner
 
