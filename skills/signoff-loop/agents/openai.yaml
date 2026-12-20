@@ -1,0 +1,3 @@
+interface:
+  display_name: "R2G Signoff Loop"
+  short_description: "Run RTL to GDS and physical signoff"

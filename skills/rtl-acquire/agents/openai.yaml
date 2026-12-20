@@ -1,0 +1,3 @@
+interface:
+  display_name: "R2G RTL Acquire"
+  short_description: "Build screened pre-layout RTL corpora"

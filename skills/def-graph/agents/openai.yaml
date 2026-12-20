@@ -1,0 +1,3 @@
+interface:
+  display_name: "R2G DEF Graph"
+  short_description: "Build verified datasets from signed-off layouts"
