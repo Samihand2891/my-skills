@@ -2,7 +2,7 @@
 
 The supplied prompt requests a talk about AI acceleration and gives the model broad permission to choose composition, graphics, and transitions. The presentation suggests an approach that can transfer to other subjects. Each scene turns an abstract idea into a visible rule, and the deck itself participates in that idea by appearing to revise and outgrow its own frame.
 
-The supplied URL did not load in the inspection environment. The observations below are grounded in the publicly documented rendering, mirror listing, and scene-level source analysis. The reusable production workflow is an adaptation. The original generation process beyond the published prompt was not observed.
+The original page's HTML was inspected as text. It confirms keyboard advance, transition hooks, browser audio, and the closing scene's change of question. The browser preview timed out, so the scene descriptions also draw on the public rendering, mirror listing, and independent source analysis. The reusable production workflow is an adaptation. The original generation process beyond the published prompt was not observed.
 
 - [Supplied interactive presentation](https://vibecheck-the-last-boring-slide.vercel.app/#questions)
 - [Public rendering of the presentation](https://www.youtube.com/watch?v=6NzfQxvlAdc)
