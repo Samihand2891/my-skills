@@ -11,9 +11,14 @@ git clone https://github.com/Samihand2891/my-skills.git
 Copy-Item -Recurse -Force .\my-skills\skills\professor-email-outreach "$HOME\.codex\skills\professor-email-outreach"
 Copy-Item -Recurse -Force .\my-skills\skills\socratic-design-partner "$HOME\.codex\skills\socratic-design-partner"
 Copy-Item -Recurse -Force .\my-skills\skills\second-brain-builder "$HOME\.codex\skills\second-brain-builder"
+Copy-Item -Recurse -Force .\my-skills\skills\cinematic-ppt "$HOME\.codex\skills\cinematic-ppt"
 ```
 
 Each installed folder must contain its `SKILL.md` at the top level. Restart or refresh your agent's skill catalog after installation.
+
+## Cinematic PowerPoint
+
+Turn a topic or source brief into an editable PowerPoint with a visual story, intentional reveals, and speaker cues. Try `Use $cinematic-ppt to make a seven-minute PowerPoint about my five-stage CPU pipeline for a design verification interview.` [Skill instructions](skills/cinematic-ppt/SKILL.md)
 
 ## Second Brain Builder
 
